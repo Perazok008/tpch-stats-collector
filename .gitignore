@@ -10,5 +10,4 @@ wheels/
 .venv
 
 databases/
-profiles/
-results/
+runs/

@@ -7,4 +7,5 @@ requires-python = ">=3.12"
 dependencies = [
     "duckdb>=1.5.2",
     "pandas>=3.0.2",
+    "psutil>=5.9",
 ]
